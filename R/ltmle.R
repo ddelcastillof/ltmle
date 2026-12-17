@@ -561,6 +561,7 @@ CreateInputs <- function(data, Anodes, Cnodes, Lnodes, Ynodes, survivalOutcome, 
   return(inputs)
 }
 
+#' @export
 # Prevent misspelled argument after $ from returning NULL
 `$.ltmleInputs` <- function(x, name) {
   if (! (name %in% names(x))) stop(paste(name, "is not an element of x"))
