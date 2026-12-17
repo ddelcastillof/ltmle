@@ -37,5 +37,5 @@ Collate:
 URL: https://github.com/joshuaschwab/ltmle,
     http://joshuaschwab.github.io/ltmle/
 BugReports: https://github.com/joshuaschwab/ltmle/issues
-RoxygenNote: 7.2.3
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.2
