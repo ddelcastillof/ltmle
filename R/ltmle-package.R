@@ -10,8 +10,6 @@
 #' and odds ratio.
 #'
 #'
-#' @name ltmle-package
-#' @docType package
 #' @author Joshua Schwab, Samuel Lendle, Maya Petersen, and Mark van der Laan,
 #' with contributions from Susan Gruber
 #'
@@ -47,7 +45,7 @@
 #'
 #' ## For examples see examples(ltmle) and \url{http://joshuaschwab.github.io/ltmle/}
 #'
-NULL
+"_PACKAGE"
 
 
 
