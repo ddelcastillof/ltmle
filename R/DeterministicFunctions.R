@@ -25,8 +25,7 @@
 #' assumes that once Y jumps to 1, all future Y nodes stay 1 and treatment does
 #' not change. It is not necessary to specify this in deterministic functions.
 #' 
-#' @aliases MaintainTreatment MaintainControl deterministic.g.function_template
-#' deterministic.Q.function_template
+#' @aliases MaintainTreatment MaintainControl deterministic.g.function_template deterministic.Q.function_template
 #' @param data the 'data' data.frame passed to \code{ltmle} or \code{ltmleMSM}
 #' @param current.node the column index of data corresponding to the A or C
 #' node (for g) or L or Y node (for Q)

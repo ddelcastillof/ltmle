@@ -1291,9 +1291,7 @@ EstimateTime <- function(inputs) {
 #'
 #' \code{summary.ltmleMSM} returns a matrix of MSM parameter estimates.
 #'
-#' @aliases summary.ltmle print.ltmle print.summary.ltmle summary.ltmleMSM
-#' print.ltmleMSM print.summary.ltmleMSM summary.ltmleEffectMeasures
-#' print.ltmleEffectMeasures print.summary.ltmleEffectMeasures
+#' @aliases summary.ltmle print.ltmle print.summary.ltmle summary.ltmleMSM print.ltmleMSM print.summary.ltmleMSM summary.ltmleEffectMeasures print.ltmleEffectMeasures print.summary.ltmleEffectMeasures
 #' @param object an object of class "\code{ltmle}" or "\code{ltmleMSM}" or
 #' "\code{ltmleEffectMeasures}", usually a result of a call to
 #' \code{\link{ltmle}} or \code{\link{ltmleMSM}}.
