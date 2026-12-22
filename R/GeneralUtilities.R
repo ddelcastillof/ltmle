@@ -74,7 +74,8 @@ is.equal <- function(...) {
 #if warning is in ignoreWarningList, ignore it; otherwise post it as usual
 SuppressGivenWarnings <- function(expr, warningsToIgnore) {
   h <- function (w) {
-    if (w$message %in% warningsToIgnore) invokeRestart( "muffleWarning" )
+    msg <- sub("^prediction from rank-deficient fit.*", "prediction from a rank-deficient fit may be misleading", w$message) #reworded in R 4.3
+    if (msg %in% warningsToIgnore) invokeRestart( "muffleWarning" )
   }
   withCallingHandlers(expr, warning = h )
 }
