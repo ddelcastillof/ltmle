@@ -1,4 +1,5 @@
 context("Weights")
+set.seed(4)
 
 n <- 300
 W <- rnorm(n)

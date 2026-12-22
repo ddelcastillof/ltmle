@@ -35,6 +35,7 @@ test_that("treatment specific mean point treatment matches Susan Gruber tmle pac
 
 
 test_that("simple longitudinal data matches code from Susan Gruber paper", {
+  set.seed(2)
   niter <- 10
   for (i in 1:niter) {
     n <- 1000
