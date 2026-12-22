@@ -1,0 +1,6 @@
+^vignettes/articles$
+^\.github$
+^_pkgdown\.yml$
+^index\.md$
+^docs$
+^CRAN-SUBMISSION$

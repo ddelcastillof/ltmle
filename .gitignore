@@ -2,7 +2,6 @@
 */.DS_Store
 inst/ignore
 .Rproj.user
-.Rbuildignore
 .Rhistory
 data/PreviousReleaseTests copy.RData
 *.Rproj
