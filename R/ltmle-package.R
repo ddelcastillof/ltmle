@@ -12,8 +12,6 @@
 #'
 #' @author Joshua Schwab, Samuel Lendle, Maya Petersen, and Mark van der Laan,
 #' with contributions from Susan Gruber
-#'
-#' Maintainer: Joshua Schwab \email{jschwab77@berkeley.edu}
 #' @seealso \code{\link{ltmle}}
 #' @references
 #' Bang, Heejung, and James M. Robins. "Doubly robust estimation in missing data

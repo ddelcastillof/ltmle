@@ -49,7 +49,5 @@ for Observational and Experimental Data" New York: Springer, 2011.
 \author{
 Joshua Schwab, Samuel Lendle, Maya Petersen, and Mark van der Laan,
 with contributions from Susan Gruber
-
-Maintainer: Joshua Schwab \email{jschwab77@berkeley.edu}
 }
 \keyword{package}
